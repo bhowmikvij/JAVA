@@ -69,31 +69,66 @@ public class Hello {
 
         // // ---------------------------------------------------------------------------------------------------------------------------------------
 
-        // Operators In Java
-        // Arithmetic Operators --> +, -, *, /, %, +=, -=, *=, /=, %=, ++ , --
-        int a = 5;
+        // // Operators In Java
+        // // Arithmetic Operators --> +, -, *, /, %, +=, -=, *=, /=, %=, ++ , --
+        // int a = 5;
+        // int b = 10;
+
+        // int c = a+b;
+        // int d = a-b;
+        // int e = a*b;
+        // int f = a/b;
+        // int g = a%b;
+
+        // System.out.println(c + " , " + d + " , " + e + " , " + f + " , " + g); // 15 , -5 , 50 , 0 , 5
+
+        // int h = a + 2;
+        // //h = h + 2; // Since this is okay in CSE
+
+        // // h += 2; // h = h + 2; // h = 9
+        // // h -= 2; // h = h - 2; // 7
+        // // h *= 3; // h = h * 3;
+        // // h /= 5; // h = h / 5;
+        // h %= 5; // h = h % 5;
+
+        // System.out.println(h); 
+
+        // int i = 6;
+        // i++; // i = i + 1 --> i += 1; 7 
+        // i--; // i = i - 1 --> i -= 1; 5 
+        // System.out.println(i); 
+
+        // // pre increment and post increment/decrement.
+
+        // int j = 7;
+        // j++;  //postfix increment
+        // ++j; // prefix increment
+        
+        // // j = 9
+        // int k = j++; // k = j; j = j + 1;
+        // System.out.println(j + " , " + k); // 10, 9
+
+        // int l = ++j; // l = j + 1;
+
+        // System.out.println(j + " , " + l); // 11, 11
+
+        // // ---------------------------------------------------------------------------------------------------------------------------------------
+
+        // Relational Operators --> <, >, <=, >=, ==, !=
+        int a = 10;
         int b = 10;
 
-        int c = a+b;
-        int d = a-b;
-        int e = a*b;
-        int f = a/b;
-        int g = a%b;
+        boolean c = (a == b);
+        System.out.println(c); // true 
 
-        System.out.println(c + " , " + d + " , " + e + " , " + f + " , " + g); // 15 , -5 , 50 , 0 , 5
+        boolean d = (a != b);
+        System.out.println(d); // false
 
-        int h = a + 2;
-        //h = h + 2; // Since this is okay in CSE
+        boolean e = (a < b);
+        System.out.println(e); // false
 
-        // h += 2; // h = h + 2; // h = 9
-        // h -= 2; // h = h - 2; // 7
-        // h *= 3; // h = h * 3;
-        // h /= 5; // h = h / 5;
-        h %= 5; // h = h % 5;
-
-        System.out.println(h);  // 5
-        
-
+        boolean f = (a <= b);
+        System.out.println(f); // true
 
 
 
