@@ -114,23 +114,36 @@ public class Hello {
 
         // // ---------------------------------------------------------------------------------------------------------------------------------------
 
-        // Relational Operators --> <, >, <=, >=, ==, !=
-        int a = 10;
-        int b = 10;
+        // // Relational Operators --> <, >, <=, >=, ==, !=
+        // int a = 10;
+        // int b = 10;
 
-        boolean c = (a == b);
-        System.out.println(c); // true 
+        // boolean c = (a == b);
+        // System.out.println(c); // true 
 
-        boolean d = (a != b);
-        System.out.println(d); // false
+        // boolean d = (a != b);
+        // System.out.println(d); // false
 
-        boolean e = (a < b);
-        System.out.println(e); // false
+        // boolean e = (a < b);
+        // System.out.println(e); // false
 
-        boolean f = (a <= b);
-        System.out.println(f); // true
+        // boolean f = (a <= b);
+        // System.out.println(f); // true
 
+        // ---------------------------------------------------------------------------------------------------------------------------------------
 
+        // Bitwise Operators 
+
+        // operands --> byte, short, int, long
+        // and operator (&)
+        // or operator (|)
+        // xor (^)
+        // not (~)
+        // left shift (<<)
+        // right shift (>>)
+        // unsigned right shift (>>>)
+
+        
 
     }
 }
